@@ -1,2 +1,83 @@
-ghostdriver.log
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ============================================================
+# Jupyter Notebooks
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# C++ Build Artifacts
+# ============================================================
+2048_Auto_Cpp_Backend/2048_engine.so
+2048_Auto_Cpp_Backend/console_game
+2048_Auto_Cpp_Backend/heuristic_table.h
+standalone_ai
+*.o
+*.out
+*.dSYM/
+
+# ============================================================
+# Browser / WebDriver
+# ============================================================
+chrome_profile/
+chrome/
+geckodriver-dir/
 geckodriver.log
+ghostdriver.log
+
+# ============================================================
+# Gameplay Data (large files — track separately or via LFS)
+# ============================================================
+gameplay_data.csv
+enhanced_gameplay_data.csv
+game_summaries.csv
+gameplay_data.numbers
+test_data.csv
+test_enhanced.csv
+
+# ============================================================
+# Screenshots / Media
+# ============================================================
+Capture.PNG
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================================
+# Docker / Monitoring
+# ============================================================
+prometheus_data/
+grafana_data/
+
+# ============================================================
+# Misc
+# ============================================================
+*.log
+*.tmp
+*.bak
+production/
+old-browser-based/
+archive/
